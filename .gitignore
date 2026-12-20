@@ -1,0 +1,7 @@
+*
+!*/
+!*.py
+!README.md
+!aggregate_metrics.csv
+!.gitignore
+.venv/
